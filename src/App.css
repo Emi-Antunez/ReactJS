@@ -1,0 +1,94 @@
+/* App.css: diseño moderno en escala de grises, blanco y negro */
+
+body {
+  padding-top: 4.5rem;
+  background: #f8f9fa;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: #222;
+  color: #fff;
+  padding: 1.2rem 2rem;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  border-radius: 0 0 16px 16px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  margin: 2rem 0;
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+input[type="text"], input[type="number"] {
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  padding: 0.7rem 1.2rem;
+  font-size: 1.1rem;
+  color: #222;
+  background: #f1f1f1;
+  transition: border 0.2s;
+}
+input:focus {
+  border-color: #222;
+  outline: none;
+}
+
+button[type="submit"] {
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+}
+button[type="submit"]:hover {
+  background: #444;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+th, td {
+  border: 1px solid #bbb;
+  padding: 1rem 1.2rem;
+  text-align: left;
+  color: #222;
+  font-size: 1.1rem;
+}
+th {
+  background: #f1f1f1;
+  font-weight: 600;
+}
+tr:nth-child(even) {
+  background: #f7f7f7;
+}
+tr:hover {
+  background: #eaeaea;
+}
